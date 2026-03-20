@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* 1 task */
+.gender {
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  accent-color: green;
+}
+/* 2 task */
+.select-content {
+  width: 300px;
+  border: solid rgb(207, 205, 205);
+  border-width: 4px 7px;
+  padding: 10px 15px;
+}
+.select {
+  width: 255px;
+  border: 1px solid gray;
+  border-radius: 2px;
+  color: rgb(80, 77, 77);
+  padding: 5px;
+}
+/* 3 task */
+.primary {
+  margin: 50px;
+  padding: 10px 20px;
+  background-color: rgb(180, 178, 178);
+  border-radius: 5px;
+  border: none;
+  box-shadow: 0px 1px 13px 8px rgba(34, 60, 80, 0.2);
+}
+.sm {
+  font-size: 1.5em;
+}
+.xl {
+  font-size: 2em;
+}
+/* 4 task */
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #fff;
+}
+.nav-menu {
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+}
+.nav-menu-item {
+  display: block;
+  padding: 7px 10px;
+  background-color: #444;
+}
+.dropdown .dropdown-item {
+  background-color: #333;
+}
+.dropdown {
+  position: relative;
+}
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+}
+.dropdown-menu a {
+  display: block;
+  padding: 7px 10px;
+  width: 100%;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+.nav-menu a:hover {
+  background-color: #555;
+}
